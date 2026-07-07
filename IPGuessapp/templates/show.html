@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saved Inputs</title>
+</head>
+<body>
+
+    <h2>Saved Inputs</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>ID</th>
+            <th>Input</th>
+        </tr>
+
+        {% for i in obj %}
+        <tr>
+            <td>{{ i.id }}</td>
+            <td>{{ i.ip }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    <br>
+
+    <a href="{% url 'guess_url' %}">
+        <button>Add New Input</button>
+    </a>
+
+</body>
+</html>
